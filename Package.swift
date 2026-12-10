@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.19.0")
+            .exact("15.20.0")
         ),
         .package(
             url: "https://github.com/StartApp-SDK/StartAppSDK-SwiftPackage.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPStartAppAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-StartApp/releases/download/15.19.0/TPStartAppAdapter-15.19.0.xcframework.zip",
-            checksum: "e61fefd81b0d77e12c090413c2ce159f25a07e1317d947cb046be8e9e6db4220"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-StartApp/releases/download/15.20.0/TPStartAppAdapter-15.20.0.xcframework.zip",
+            checksum: "08b1b2d64977d5919ec1cd4fa67d81cf4d0f390a20a81de0ceaf32955444e2a6"
         ),
     ]
 )
